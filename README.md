@@ -1,16 +1,17 @@
-## Hi there 👋
+# Alexander Veiga
 
-<!--
-**alex-veiga03/alex-veiga03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance & Business Analytics Graduate focused on portfolio optimization, quantitative modeling, and investment analytics.
 
-Here are some ideas to get you started:
+## Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio Risk & Return Optimization Platform  
+Live App: https://alex-veiga03-portfolio-risk-optimization.share.connect.posit.cloud  
+GitHub Repo: https://github.com/alex-veiga03/portfolio-risk-optimization
+
+## Technical Skills
+Python (NumPy, Pandas, SciPy, Matplotlib)  
+Portfolio Optimization  
+Sharpe Ratio Modeling  
+Constrained Nonlinear Optimization  
+Bloomberg Terminal  
+Excel Financial Modeling
